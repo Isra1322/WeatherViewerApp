@@ -1,0 +1,16 @@
+<resources>
+    <style name="Theme.WeatherViewerApp" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/samsung_blue</item>
+        <item name="colorPrimaryVariant">@color/samsung_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/samsung_blue</item>
+        <item name="colorSecondaryVariant">@color/samsung_blue</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/samsung_blue</item>
+    </style>
+
+    <!-- Estilo para que el botón sea un círculo perfecto -->
+    <style name="ShapeAppearance.Circle" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>

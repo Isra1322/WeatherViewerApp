@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">WeatherViewer</string>
+    <!-- Coloca tu API key de OpenWeatherMap aquí -->
+    <string name="api_key">28204c1fad4806460b8ed2f660b8b67a</string>
+    <!-- <string name="web_service_url">http://api.openweathermap.org/data/2.5/forecast/daily?q=</string>-->
+    <string name="web_service_url">https://api.openweathermap.org/data/2.5/forecast?q=</string>
+    <string name="invalid_url">URL no válida</string>
+    <string name="weather_condition_image">Condición climática</string>
+    <string name="high_temp">Máx: %s</string>
+    <string name="low_temp">Mín: %s</string>
+    <string name="day_description">%1$s: %2$s</string>
+    <string name="humidity">Humedad: %s</string>
+    <string name="hint_text">Ingresa una ciudad (ej. Boston, MA, US)</string>
+    <string name="read_error">No se pudieron leer los datos meteorológicos</string>
+    <string name="connect_error">No se pudo conectar a OpenWeatherMap.org</string>
+</resources>
